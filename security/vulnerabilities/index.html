@@ -732,6 +732,68 @@
     
 
     
+        <dt><a href="/htcondor/security/vulnerabilities/HTCONDOR-2026-0008.html">HTCONDOR-2026-0008</a></dt>
+        <dd>
+            A user who has WRITE authorization to an Access Point (i.e. is allowed
+to place jobs) can cause HTCondor to chown any directory on an
+Execution Point where the user's job runs to the user's account.
+
+        </dd>
+    
+
+    
+        <dt><a href="/htcondor/security/vulnerabilities/HTCONDOR-2026-0007.html">HTCONDOR-2026-0007</a></dt>
+        <dd>
+            A user who has WRITE authorization to an Access Point (i.e. is allowed
+to place jobs) can cause HTCondor to write a file with the user's
+contents as any other non-root user anywhere on the AP filesystem.
+
+        </dd>
+    
+
+    
+        <dt><a href="/htcondor/security/vulnerabilities/HTCONDOR-2026-0006.html">HTCONDOR-2026-0006</a></dt>
+        <dd>
+            A user who has WRITE authorization to an Access Point (i.e. is allowed
+to place jobs) can cause HTCondor to delete any file on the Access Point
+as user 'condor'.
+
+        </dd>
+    
+
+    
+        <dt><a href="/htcondor/security/vulnerabilities/HTCONDOR-2026-0005.html">HTCONDOR-2026-0005</a></dt>
+        <dd>
+            A user who has WRITE authorization to an Access Point (i.e. is allowed
+to place jobs) can impersonate the 'condor' user to daemons of that
+Access Point.
+This can allow the user to issue ADMINISTRATOR-level commands, edit any
+attribute in any job ClassAd, and potentially enable the impersonation
+of other user accounts on the AP.
+
+        </dd>
+    
+
+    
+        <dt><a href="/htcondor/security/vulnerabilities/HTCONDOR-2026-0004.html">HTCONDOR-2026-0004</a></dt>
+        <dd>
+            A user can craft an IDToken for any identity, which all HTCondor daemons
+will accept as valid.
+
+        </dd>
+    
+
+    
+        <dt><a href="/htcondor/security/vulnerabilities/HTCONDOR-2026-0003.html">HTCONDOR-2026-0003</a></dt>
+        <dd>
+            An attacker who can observe the network traffic of a client using
+Kerberos to authenticate to an HTCondor daemon can impersonate that
+client to the same daemon.
+
+        </dd>
+    
+
+    
         <dt><a href="/htcondor/security/vulnerabilities/HTCONDOR-2026-0002.html">HTCONDOR-2026-0002</a></dt>
         <dd>
             A user who has WRITE authorization to an Access Point (i.e. is allowed
