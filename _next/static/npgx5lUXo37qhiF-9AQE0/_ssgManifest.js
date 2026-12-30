@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fevent_summary\u002F[name]","\u002Ffeatured-users\u002F[...slug]","\u002Fnews\u002F[...slug]","\u002Fsecurity\u002Fvulnerabilities\u002F[id]","\u002Ftech-blog\u002F[...slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

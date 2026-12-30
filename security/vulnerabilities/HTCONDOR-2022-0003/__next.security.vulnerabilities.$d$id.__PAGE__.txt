@@ -1,0 +1,78 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0g7dy6c-ovqtf.js"
+4:I[94152,["$3"],"default"]
+5:I[35802,["$3"],"default"]
+e:"/_next/static/chunks/0-pljf0zj8rcs.js"
+f:"/_next/static/chunks/1pn9c_moi61-g.js"
+10:"/_next/static/chunks/1uwjgi-gvqm3u.js"
+11:"/_next/static/chunks/2xmz86ijar5u_.js"
+12:"/_next/static/chunks/0m-qfiirk16xw.js"
+13:"/_next/static/chunks/2n19ne837l543.js"
+14:I[23888,["$e","$f","$10","$11","$12","$13"],"default"]
+15:I[20750,["$e","$f","$10","$11","$12","$13"],"default"]
+16:I[47266,["$e","$f","$10","$11","$12","$13"],"default"]
+17:I[49448,["$e","$f","$10","$11","$12","$13"],"default"]
+25:"ViewportBoundary"
+26:I[36193,["$3"],"$25"]
+27:"MetadataBoundary"
+28:I[36193,["$3"],"$27"]
+29:"$Sreact.suspense"
+2a:I[99376,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$L14",null,{"component":"div","sx":[{"position":"relative","overflow":"hidden"},{"bgcolor":"ink.main","color":"common.white","--focus-ring":"#ffffff","--quiet":"#d0d0d4","&& .MuiLink-underlineAlways":{"textDecorationColor":"currentColor"}},{"mb":{"xs":"1.5rem","md":"2.25rem"},"borderBottom":3,"borderColor":"secondary.main"}],"children":[["$","$L14",null,{"component":"svg","viewBox":"0 0 664 244","aria-hidden":"true","focusable":"false","sx":[{"position":"absolute","display":"block","height":"auto","pointerEvents":"none","color":"ink.light"},{"width":{"xs":"120%","md":"54%"},"maxWidth":{"md":900},"right":{"xs":"-52%","md":"-6%"},"top":{"xs":"-1rem","md":"-1.75rem"}}],"children":["$","path",null,{"fill":"currentColor","d":"M0 0C112 18 246 62 337 133C421 67 530 27 664 0C552 56 420 146 342 239Q336 247 329 239C250 148 118 48 8 8Q0 5 0 0Z"}]}],["$","$L15",null,{"maxWidth":"xl","sx":{"position":"relative","minHeight":{"xs":"5.5rem","md":"7.5rem"},"display":"flex","flexDirection":"column","justifyContent":"center","py":{"xs":"1.5rem","md":"1.75rem"}},"children":["$","$L14",null,{"sx":{"ml":"max(0px, calc((100% - 56rem) / 2))","maxWidth":"56rem"},"children":["$undefined",["$","$L16",null,{"variant":"h1","component":"h1","sx":{"m":0,"maxWidth":"100%","overflowWrap":"break-word"},"children":"HTCONDOR-2022-0003"}],["$","$L14",null,{"sx":{"mt":"0.75rem"},"children":["$","$L16",null,{"variant":"h5","component":"p","children":["$","$L17",null,{"href":"http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-26110","children":"CVE-2022-26110"}]}]}]]}]}]]}],["$","$L15",null,{"maxWidth":"xl","sx":{"pb":"4rem"},"children":["$","$L14",null,{"sx":{"maxWidth":"56rem","mx":"auto"},"children":[["$","$L14",null,{"component":"b","sx":{"typography":"h5"},"children":"Summary: "}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"<p>When a user authenticates to an HTCondor daemon using the CLAIMTOBE\nmethod, the user can then impersonate any entity when issuing additional\ncommands to that daemon.</p>"}}],["$","$L14",null,{"component":"dl","sx":{"display":"grid","gridTemplateColumns":{"xs":"repeat(2, minmax(0, 1fr))","md":"repeat(5, minmax(0, 1fr))"},"gap":"1rem","m":0,"mt":"1.5rem","mb":"2.5rem","p":{"xs":"1rem","md":"1.5rem"},"bgcolor":"pale.main","border":1,"borderColor":"divider","borderRadius":1},"children":[["$","div","Component",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Component"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"All daemons"}]]}],["$","div","Vulnerable Versions",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Vulnerable Versions"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"All versions"}]]}],["$","div","Platform",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Platform"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"All platforms"}]]}],["$","div","Availability",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Availability"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"Not known to be publicly exploited"}]]}],["$","div","Fix Available",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Fix Available"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"8.8.16, 9.0.10, 9.6.0"}]]}],["$","div","Status",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Status"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"Verified"}]]}],["$","div","Access Required",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Access Required"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"READ access to any daemon"}]]}],["$","div","Host Type Required",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Host Type Required"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"Submit or Execute host"}]]}],["$","div","Effort Required",{"children":["$L18","$L19"]}],"$L1a","$L1b","$L1c"]}],"$L1d","$L1e","$L1f","$L20","$L21"]}]}]],["$L22"],"$L23"]}],"p":"$@24","v":null,"s":"$8"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"HTCONDOR-2022-0003","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$7","s":"$8"},"c":"$Qd"}]]
+9:[["children",{"s":"vulnerabilities","h":262240,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"security","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$29",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"HTCONDOR-2022-0003 — HTCondor Software Suite"}],["$","meta","1",{"name":"description","content":"When a user authenticates to an HTCondor daemon using the CLAIMTOBE method, the user can then impersonate any entity when issuing additional commands to that daemon."}],["$","meta","2",{"name":"application-name","content":"HTCondor Software Suite"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","4",{"rel":"canonical","href":"https://htcondor.org/security/vulnerabilities/HTCONDOR-2022-0003/"}],["$","meta","5",{"name":"google-site-verification","content":"lCkv5T7d4arQ-RPy5tUh6QyB5b3g6dlYtGxotDj1anQ"}],["$","meta","6",{"property":"og:title","content":"HTCONDOR-2022-0003 — HTCondor Software Suite"}],["$","meta","7",{"property":"og:description","content":"When a user authenticates to an HTCondor daemon using the CLAIMTOBE method, the user can then impersonate any entity when issuing additional commands to that daemon."}],["$","meta","8",{"property":"og:url","content":"https://htcondor.org/security/vulnerabilities/HTCONDOR-2022-0003/"}],["$","meta","9",{"property":"og:site_name","content":"HTCondor Software Suite"}],["$","meta","10",{"property":"og:locale","content":"en_US"}],["$","meta","11",{"property":"og:image","content":"https://htcondor.org/opengraph-image.jpg"}],["$","meta","12",{"property":"og:image:width","content":"601"}],["$","meta","13",{"property":"og:image:height","content":"300"}],["$","meta","14",{"property":"og:image:alt","content":"HTCondor Software Suite"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"HTCONDOR-2022-0003 — HTCondor Software Suite"}],["$","meta","18",{"name":"twitter:description","content":"When a user authenticates to an HTCondor daemon using the CLAIMTOBE method, the user can then impersonate any entity when issuing additional commands to that daemon."}],["$","meta","19",{"name":"twitter:image","content":"https://htcondor.org/opengraph-image.jpg"}],["$","meta","20",{"name":"twitter:image:alt","content":"HTCondor Software Suite"}],["$","meta","21",{"name":"twitter:image:width","content":"601"}],["$","meta","22",{"name":"twitter:image:height","content":"300"}],["$","link","23",{"rel":"icon","href":"/favicon.ico?favicon.1d8-boh_ar0t-.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L2a","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@2b","v":null,"s":"$8"}},"u":"$@2c","b":"npgx5lUXo37qhiF-9AQE0"}
+2e:I[36193,["$3"],"OutletBoundary"]
+18:["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Effort Required"}]
+19:["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"Medium"}]
+1a:["$","div","Impact/Consequences",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Impact/Consequences"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"High"}]]}]
+1b:["$","div","Fixed Date",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Fixed Date"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"2022-03-15"}]]}]
+1c:["$","div","Credit",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Credit"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"Jaime Frey"}]]}]
+1d:[["$","$L14",null,{"component":"b","sx":{"typography":"h5","display":"inline-block","mt":"1rem"},"children":["Access Required",":"]}]," ",["$","span",null,{"children":"READ access to any daemon"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"<p>An attacker need only have READ-level authorization to a vulnerable\ndaemon using the CLAIMTOBE authentication method.\nThis means they are able to run tools like condor_q or condor_status.\nMany pools do not restrict who can issue READ-level commands, and\nCLAIMTOBE is allowed for READ-level commands in the default\nconfiguration.\nThus, it is likely that an attacker could execute this command remotely\nfrom an untrusted network, unless prevented by a firewall or other\nnetwork-level access controls.\n</p>"}}]]
+1e:[["$","$L14",null,{"component":"b","sx":{"typography":"h5","display":"inline-block","mt":"1rem"},"children":["Effort Required",":"]}]," ",["$","span",null,{"children":"Medium"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"<p>An attacker would need to write custom tools and be familiar with\nHTCondor's internal communication APIs to carry out a successful\nattack.\n</p>"}}]]
+1f:[["$","$L14",null,{"component":"b","sx":{"typography":"h5","display":"inline-block","mt":"1rem"},"children":["Impact/Consequences Required",":"]}]," ",["$","span",null,{"children":"High"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"<p>This attack allows a user to impersonate any user, administrator, or\ndaemon, and issue any command they are authorized for to the vulnerable\ndaemon.\n</p>"}}]]
+2d:T4b3,<p>Upgrading all HTCondor daemons to version 8.8.16, 9.0.10, or 9.6.0 fully
+addresses this vulnerability.
+<p>
+If upgrading isn't possible, you can work around this issue by not allowing the CLAIMTOBE
+authentication method. This means overriding the default list of
+authentication methods for READ authorization  (which includes
+CLAIMTOBE by default).
+On linux and macOS, add this to your configuration files:
+<div style="text-indent: 3em;">
+    <pre>SEC_READ_AUTHENTICATION_METHODS = FS,IDTOKENS,KERBEROS,SCITOKENS,SSL</pre>
+</div>
+<p>
+On Windows, add this to your configuration files:
+<div style="text-indent: 3em;">
+    <pre>SEC_READ_AUTHENTICATION_METHODS = NTSSPI,IDTOKENS,KERBEROS,SCITOKENS,SSL
+</div>
+
+<p>
+If you installed HTCondor with the <code>get_htcondor</code> tool,
+then <code>SEC_READ_AUTHENTICATION_METHODS</code> has already been
+set to exclude CLAIMTOBE.
+<p>
+You must also check the other <code>SEC_&lt;level&gt;_AUTHENTICATION_METHODS</code>
+configuration parameters and ensure that CLAIMTOBE isn't mentioned.
+If the following command doesn't print any output, then you are safe:
+<div style="text-indent: 3em;">
+    <pre>condor_config_val -summary | grep -i CLAIMTOBE</pre>
+</div>
+</p>20:[["$","$L14",null,{"component":"b","sx":{"typography":"h5","display":"inline-block","mt":"1rem"},"children":["Workaround",":"]}]," ","$undefined",["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2d"}}]]
+21:[["$","$L14",null,{"component":"b","sx":{"typography":"h5","display":"inline-block","mt":"1rem"},"children":["Full Details",":"]}]," ","$undefined",["$","div",null,{"dangerouslySetInnerHTML":{"__html":"<p>Embargoed until future notice.</p>"}}]]
+22:["$","script","script-0",{"src":"/_next/static/chunks/2n19ne837l543.js","async":true}]
+23:["$","$L2e",null,{"children":["$","$29",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+2c:true
+8:300
+2f:null
+8:C
+c:"$undefined"
+a:"$undefined"
+6:"$undefined"
+2b:"$undefined"
+24:"$undefined"

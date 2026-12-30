@@ -1,1 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /manual/
+
+Host: https://htcondor.com
 Sitemap: https://htcondor.com/sitemap.xml

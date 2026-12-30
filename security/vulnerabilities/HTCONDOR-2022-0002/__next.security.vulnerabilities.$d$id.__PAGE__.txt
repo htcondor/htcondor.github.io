@@ -1,0 +1,77 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0g7dy6c-ovqtf.js"
+4:I[94152,["$3"],"default"]
+5:I[35802,["$3"],"default"]
+e:"/_next/static/chunks/0-pljf0zj8rcs.js"
+f:"/_next/static/chunks/1pn9c_moi61-g.js"
+10:"/_next/static/chunks/1uwjgi-gvqm3u.js"
+11:"/_next/static/chunks/2xmz86ijar5u_.js"
+12:"/_next/static/chunks/0m-qfiirk16xw.js"
+13:"/_next/static/chunks/2n19ne837l543.js"
+14:I[23888,["$e","$f","$10","$11","$12","$13"],"default"]
+15:I[20750,["$e","$f","$10","$11","$12","$13"],"default"]
+16:I[47266,["$e","$f","$10","$11","$12","$13"],"default"]
+17:I[49448,["$e","$f","$10","$11","$12","$13"],"default"]
+26:"ViewportBoundary"
+27:I[36193,["$3"],"$26"]
+28:"MetadataBoundary"
+29:I[36193,["$3"],"$28"]
+2a:"$Sreact.suspense"
+2b:I[99376,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$L14",null,{"component":"div","sx":[{"position":"relative","overflow":"hidden"},{"bgcolor":"ink.main","color":"common.white","--focus-ring":"#ffffff","--quiet":"#d0d0d4","&& .MuiLink-underlineAlways":{"textDecorationColor":"currentColor"}},{"mb":{"xs":"1.5rem","md":"2.25rem"},"borderBottom":3,"borderColor":"secondary.main"}],"children":[["$","$L14",null,{"component":"svg","viewBox":"0 0 664 244","aria-hidden":"true","focusable":"false","sx":[{"position":"absolute","display":"block","height":"auto","pointerEvents":"none","color":"ink.light"},{"width":{"xs":"120%","md":"54%"},"maxWidth":{"md":900},"right":{"xs":"-52%","md":"-6%"},"top":{"xs":"-1rem","md":"-1.75rem"}}],"children":["$","path",null,{"fill":"currentColor","d":"M0 0C112 18 246 62 337 133C421 67 530 27 664 0C552 56 420 146 342 239Q336 247 329 239C250 148 118 48 8 8Q0 5 0 0Z"}]}],["$","$L15",null,{"maxWidth":"xl","sx":{"position":"relative","minHeight":{"xs":"5.5rem","md":"7.5rem"},"display":"flex","flexDirection":"column","justifyContent":"center","py":{"xs":"1.5rem","md":"1.75rem"}},"children":["$","$L14",null,{"sx":{"ml":"max(0px, calc((100% - 56rem) / 2))","maxWidth":"56rem"},"children":["$undefined",["$","$L16",null,{"variant":"h1","component":"h1","sx":{"m":0,"maxWidth":"100%","overflowWrap":"break-word"},"children":"HTCONDOR-2022-0002"}],["$","$L14",null,{"sx":{"mt":"0.75rem"},"children":["$","$L16",null,{"variant":"h5","component":"p","children":["$","$L17",null,{"href":"http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-45104","children":"CVE-2021-45104"}]}]}]]}]}]]}],["$","$L15",null,{"maxWidth":"xl","sx":{"pb":"4rem"},"children":["$","$L14",null,{"sx":{"maxWidth":"56rem","mx":"auto"},"children":[["$","$L14",null,{"component":"b","sx":{"typography":"h5"},"children":"Summary: "}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"<p>A piece of secret information is sent over the network in the clear if\nthe administrator has configured weaker encryption protocols or if\nsome of the HTCondor daemons are version 8.8 or earlier.\nAn attacker could use this secret information to control the slot of\nanother user, including running their own code as that user.\nAn attacker could also impersonate a condor_negotiator and\ncondor_startd, tricking the condor_schedd into sending them the jobs\nof any user.</p>"}}],["$","$L14",null,{"component":"dl","sx":{"display":"grid","gridTemplateColumns":{"xs":"repeat(2, minmax(0, 1fr))","md":"repeat(5, minmax(0, 1fr))"},"gap":"1rem","m":0,"mt":"1.5rem","mb":"2.5rem","p":{"xs":"1rem","md":"1.5rem"},"bgcolor":"pale.main","border":1,"borderColor":"divider","borderRadius":1},"children":[["$","div","Component",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Component"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"Schedd daemon"}]]}],["$","div","Vulnerable Versions",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Vulnerable Versions"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"8.9.3 and above"}]]}],["$","div","Platform",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Platform"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"All platforms"}]]}],["$","div","Availability",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Availability"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"Not known to be publicly exploited"}]]}],["$","div","Fix Available",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Fix Available"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"9.0.10, 9.6.0"}]]}],["$","div","Status",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Status"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"Verified"}]]}],["$","div","Access Required",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Access Required"}],"$L18"]}],"$L19","$L1a","$L1b","$L1c","$L1d"]}],"$L1e","$L1f","$L20","$L21","$L22"]}]}]],["$L23"],"$L24"]}],"p":"$@25","v":null,"s":"$8"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"HTCONDOR-2022-0002","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$7","s":"$8"},"c":"$Qd"}]]
+9:[["children",{"s":"vulnerabilities","h":262240,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"security","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L27",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L29",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"HTCONDOR-2022-0002 — HTCondor Software Suite"}],["$","meta","1",{"name":"description","content":"A piece of secret information is sent over the network in the clear if the administrator has configured weaker encryption protocols or if some of the HTCondor daemons are version 8.8 or earlier. An attacker could use this secret information to control the slot of another user, including running their own code as that user. An attacker could also impersonate a condor_negotiator and condor_startd, tricking the condor_schedd into sending them the jobs of any user."}],["$","meta","2",{"name":"application-name","content":"HTCondor Software Suite"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","4",{"rel":"canonical","href":"https://htcondor.org/security/vulnerabilities/HTCONDOR-2022-0002/"}],["$","meta","5",{"name":"google-site-verification","content":"lCkv5T7d4arQ-RPy5tUh6QyB5b3g6dlYtGxotDj1anQ"}],["$","meta","6",{"property":"og:title","content":"HTCONDOR-2022-0002 — HTCondor Software Suite"}],["$","meta","7",{"property":"og:description","content":"A piece of secret information is sent over the network in the clear if the administrator has configured weaker encryption protocols or if some of the HTCondor daemons are version 8.8 or earlier. An attacker could use this secret information to control the slot of another user, including running their own code as that user. An attacker could also impersonate a condor_negotiator and condor_startd, tricking the condor_schedd into sending them the jobs of any user."}],["$","meta","8",{"property":"og:url","content":"https://htcondor.org/security/vulnerabilities/HTCONDOR-2022-0002/"}],["$","meta","9",{"property":"og:site_name","content":"HTCondor Software Suite"}],["$","meta","10",{"property":"og:locale","content":"en_US"}],["$","meta","11",{"property":"og:image","content":"https://htcondor.org/opengraph-image.jpg"}],["$","meta","12",{"property":"og:image:width","content":"601"}],["$","meta","13",{"property":"og:image:height","content":"300"}],["$","meta","14",{"property":"og:image:alt","content":"HTCondor Software Suite"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"HTCONDOR-2022-0002 — HTCondor Software Suite"}],["$","meta","18",{"name":"twitter:description","content":"A piece of secret information is sent over the network in the clear if the administrator has configured weaker encryption protocols or if some of the HTCondor daemons are version 8.8 or earlier. An attacker could use this secret information to control the slot of another user, including running their own code as that user. An attacker could also impersonate a condor_negotiator and condor_startd, tricking the condor_schedd into sending them the jobs of any user."}],["$","meta","19",{"name":"twitter:image","content":"https://htcondor.org/opengraph-image.jpg"}],["$","meta","20",{"name":"twitter:image:alt","content":"HTCondor Software Suite"}],["$","meta","21",{"name":"twitter:image:width","content":"601"}],["$","meta","22",{"name":"twitter:image:height","content":"300"}],["$","link","23",{"rel":"icon","href":"/favicon.ico?favicon.1d8-boh_ar0t-.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L2b","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@2c","v":null,"s":"$8"}},"u":"$@2d","b":"npgx5lUXo37qhiF-9AQE0"}
+2f:I[36193,["$3"],"OutletBoundary"]
+18:["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"Ability to capture network traffic between Schedd and Startd or Collector"}]
+19:["$","div","Host Type Required",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Host Type Required"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"N/A"}]]}]
+1a:["$","div","Effort Required",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Effort Required"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"High"}]]}]
+1b:["$","div","Impact/Consequences",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Impact/Consequences"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"High"}]]}]
+1c:["$","div","Fixed Date",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Fixed Date"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"2022-03-15"}]]}]
+1d:["$","div","Credit",{"children":[["$","$L14",null,{"component":"dt","sx":{"color":"text.secondary","fontSize":{"xs":".9375rem","md":"inherit"}},"children":"Credit"}],["$","$L14",null,{"component":"dd","sx":{"m":0,"fontWeight":700},"children":"Brian Bockelman, Jaime Frey"}]]}]
+1e:[["$","$L14",null,{"component":"b","sx":{"typography":"h5","display":"inline-block","mt":"1rem"},"children":["Access Required",":"]}]," ",["$","span",null,{"children":"Ability to capture network traffic between Schedd and Startd or Collector"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"<p>An attacker must be able to capture network traffic between a\ncondor_schedd and a condor_startd or condor_collector.\nThe HTCondor daemons must be configured to use BLOWFISH or 3DES\nencryption (the default is AES in 9.0 and above) and match password\nauthentication enabled (the default) to be vulnerable.\nA condor_schedd communicating to a version 8.8 peer is most likely to\nbe vulnerable.\n</p>"}}]]
+1f:[["$","$L14",null,{"component":"b","sx":{"typography":"h5","display":"inline-block","mt":"1rem"},"children":["Effort Required",":"]}]," ",["$","span",null,{"children":"High"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"<p>A good understanding of the HTCondor network protocol and access to\nnetwork traffic.\n</p>"}}]]
+20:[["$","$L14",null,{"component":"b","sx":{"typography":"h5","display":"inline-block","mt":"1rem"},"children":["Impact/Consequences Required",":"]}]," ",["$","span",null,{"children":"High"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"<p>Using the secret information, an attacker could manipulate a user's\nrunning job, including evicting that job or replacing that job with\none that executes the attacker's own code.\nThe attacker could impersonate a condor_startd and cause the\ncondor_schedd to send them a user's jobs for execution, allowing the\nattacker to read private data and return bogus results.\n</p>"}}]]
+2e:T54c,<p>Upgrading all HTCondor daemons to version 9.0.10 or 9.6.0 fully
+addresses this vulnerability.
+<p>
+If upgrading isn't possible, the easiest workaround is to ensure all machines are running HTCondor
+9.0.0 or above, and that the <code>SEC_XXX_ENCRYPTION_METHODS</code>
+configuration parameters are either unset or list "AES" as the first
+entry.
+<p>
+If some machines cannot be upgraded to 9.0.0 or above, then you can
+configure all machines to use encryption for all communications.
+To do this, set <code>SEC_DEFAULT_ENCRYPTION=REQUIRED</code> and ensure no other
+<code>SEC_XXX_ENCRYPTION</code> parameters set a different value.
+In 9.0 and above, the configuration templates <code>use SECURITY: strong</code>
+and <code>use SECURITY: recommended_v9_0</code> also enable encryption.
+<p>
+If some of your execute or central manager machines cannot be upgraded
+to 9.0.0 or above and their configuration cannot be altered to require
+encryption, you can disable match password authentication on your
+submit machines.
+To do this, set <code>SEC_ENABLE_MATCH_PASSWORD_AUTHENTICATION=False</code> in
+the configuration files.
+Be advised that this may require additional configuration for
+authentication and authorization between your submit and execute
+machines.
+It can also put significant extra load on your submit machines in a
+large pool (thousands of nodes).
+</p>21:[["$","$L14",null,{"component":"b","sx":{"typography":"h5","display":"inline-block","mt":"1rem"},"children":["Workaround",":"]}]," ","$undefined",["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2e"}}]]
+22:[["$","$L14",null,{"component":"b","sx":{"typography":"h5","display":"inline-block","mt":"1rem"},"children":["Full Details",":"]}]," ","$undefined",["$","div",null,{"dangerouslySetInnerHTML":{"__html":"<p>Embargoed until future notice.</p>"}}]]
+23:["$","script","script-0",{"src":"/_next/static/chunks/2n19ne837l543.js","async":true}]
+24:["$","$L2f",null,{"children":["$","$2a",null,{"name":"Next.MetadataOutlet","children":"$@30"}]}]
+2d:true
+8:300
+30:null
+8:C
+c:"$undefined"
+a:"$undefined"
+6:"$undefined"
+2c:"$undefined"
+25:"$undefined"
