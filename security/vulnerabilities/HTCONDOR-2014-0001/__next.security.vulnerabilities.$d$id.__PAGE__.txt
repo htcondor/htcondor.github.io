@@ -1,0 +1,130 @@
+2:"$Sreact.fragment"
+3:"/htcondor/_next/static/chunks/0g7dy6c-ovqtf.js"
+4:I[94152,["$3"],"default"]
+5:I[35802,["$3"],"default"]
+e:"/htcondor/_next/static/chunks/0-pljf0zj8rcs.js"
+f:"/htcondor/_next/static/chunks/1pn9c_moi61-g.js"
+10:"/htcondor/_next/static/chunks/1uwjgi-gvqm3u.js"
+11:"/htcondor/_next/static/chunks/1fyphdji_vfl3.js"
+12:"/htcondor/_next/static/chunks/1w3djtro5dg6i.js"
+13:"/htcondor/_next/static/chunks/2n19ne837l543.js"
+14:I[20750,["$e","$f","$10","$11","$12","$13"],"default"]
+15:I[23888,["$e","$f","$10","$11","$12","$13"],"default"]
+1a:"ViewportBoundary"
+1b:I[36193,["$3"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[36193,["$3"],"$1c"]
+1e:"$Sreact.suspense"
+1f:I[99376,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+16:Tb91,<h1>
+    HTCONDOR-2014-0001
+</h1>
+<hr>
+<table width='100%' summary='whole page'>
+<tr>
+    <td width='25%'><p class='h'>Summary:</p></td>
+    <td class='sv'><p class='v'>&nbsp;</p></td>
+</tr>
+<tr>
+    <td colspan='2' class='sv'><p>
+        The HTCondor scheduling daemon can leak information that could allow an attacker
+        to gain unauthorized access to jobs and to any resource the job's owner can access
+        on the execute host.
+        <a href="http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-4934">CVE-2014-4934</a>
+    </p></td>
+</tr>
+<tr><td colspan='2'>
+<br><table class='sumtable' width='100%' summary='short values'>
+<tr>
+<th width='20%'>Component</th>
+<th width='20%'>Vulnerable Versions</th>
+<th width='20%'>Platform</th>
+<th width='20%'>Availability</th>
+<th width='20%'>Fix Available</th>
+</tr>
+<tr>
+<td class='sv'>condor_schedd</td>
+<td class='sv'>8.1.4, 8.1.5, 8.1.6, and 8.2.0</td>
+<td class='sv'>all</td>
+<td class='sv'>not known to be publicly exploited</td>
+<td class='sv'>8.2.1</td>
+</tr>
+<tr>
+<th width='20%'>Status</th>
+<th width='20%'>Access Required</th>
+<th width='20%'>Host Type Required</th>
+<th width='20%'>Effort Required</th>
+<th width='20%'>Impact/Consequences</th>
+</tr>
+<tr>
+<td class='sv'>Verified</td>
+<td class='sv'>authorized HTCondor user</td>
+<td class='sv'>any host</td>
+<td class='sv'>medium</td>
+<td class='sv'>medium</td>
+</tr>
+<tr>
+<th width='20%'>Fixed Date</th>
+<th width='20%'>Credit</th>
+</tr>
+<tr>
+<td class='sv'>2014-07-07</td>
+<td class='sv'>John "TJ" Knoeller<br>HTCondor team</td>
+</tr>
+</table>
+</td></tr>
+<tr>
+    <td width='25%'><p class='h'>Access Required:</p></td>
+	<td class='sv'><p class='v'>
+	authorized HTCondor user
+	</p></td>
+</tr>
+<tr>
+    <td colspan='2' class='sv'><p>
+        This vulnerability requires HTCondor read authorization to the submit host and
+        HTCondor write authorization to an execute host in the same pool.
+    </p></td>
+</tr>
+<tr>
+    <td width='25%'><p class='h'>Effort Required:</p></td>
+    <td class='sv'><p class='v'>medium</p></td>
+</tr>
+<tr>
+    <td colspan='2' class='sv'><p>
+        Using standard HTCondor binaries, an attacker with considerable knowledge of HTCondor internals
+        could exploit this vulnerability.
+    </p></td>
+</tr>
+<tr>
+    <td width='25%'><p class='h'>Impact/Consequences:</p></td>
+    <td class='sv'><p class='v'>medium</p></td>
+</tr>
+<tr>
+    <td colspan='2' class='sv'><p>
+        An attacker could run arbitrary code impersonating the owner
+        of any queued job in the following universes: vanilla, standard, parallel, java, or vm.
+        This permits access to any resources including the hardware and the file systems available to that user on the execute host.
+        If the slot is configured to run jobs as the submitting user, an attacker could modify files in the user's home directory.
+        This vulnerability does not affect grid, local, or scheduler universe jobs.
+    </p></td>
+</tr>
+</table>d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L14",null,{"maxWidth":"xl","sx":{"pb":"4rem"},"children":["$","$L15",null,{"sx":{"& h1":{"typography":"h1","textAlign":"left","mt":0,"mb":"1.5rem","py":{"xs":"1.75rem","md":"2.5rem"},"color":"common.white","borderImage":"linear-gradient(to top, var(--red) 3px, var(--ink) 3px) fill 0 / 0 / 0 100vmax"},"& h1 a":{"color":"inherit"},"& h1 + hr":{"display":"none"},"& h2":{"fontWeight":700,"fontSize":"100%","lineHeight":"200%","letterSpacing":0},"& hr":{"clear":"both"},"& > table, & > table > tbody, & > table > tbody > tr, & > table > tbody > tr > td":{"display":{"xs":"block","sm":"revert"}},"& > table > tbody > tr > td":{"width":{"xs":"auto","sm":"revert-layer"},"overflowX":{"xs":"auto","sm":"visible"}},"& table":{"borderCollapse":"collapse"},"& th":{"bgcolor":"pale.main","verticalAlign":"baseline","textAlign":"inherit","p":"1px"},"& td":{"verticalAlign":"baseline","p":"1px"},"& .sumtable":{"textAlign":"left"},"& .sumtable :is(th, td)":{"px":".6rem","py":".35rem","textAlign":"left"},"& p":{"ml":"1em"},"& p.sv":{"lineHeight":"100%","mt":"12px","ml":0,"mb":0},"& p.sv2":{"lineHeight":"100%","mt":0,"ml":0,"mb":0},"& p.v, & p.h":{"lineHeight":"100%","ml":0,"mt":"18px","mb":"6px"},"& p.h":{"fontWeight":700},"& img.noborder":{"border":"none"},"& dl":{"ml":"2em"},"& dt":{"fontWeight":700,"fontStyle":"italic"},"& .confidential":{"textAlign":"center","fontSize":"80%","fontWeight":700},"maxWidth":"56rem","mx":"auto"},"dangerouslySetInnerHTML":{"__html":"$16"}}]}],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$8"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"HTCONDOR-2014-0001","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$7","s":"$8"},"c":"$Qd"}]]
+9:[["children",{"s":"vulnerabilities","h":262240,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"security","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"HTCONDOR-2014-0001 — HTCondor Software Suite"}],["$","meta","1",{"name":"description","content":"An attacker can potentially gain unauthorized access to jobs."}],["$","meta","2",{"name":"application-name","content":"HTCondor Software Suite"}],["$","link","3",{"rel":"manifest","href":"/htcondor/manifest.webmanifest"}],["$","link","4",{"rel":"canonical","href":"https://htcondor.org/security/vulnerabilities/HTCONDOR-2014-0001/"}],["$","meta","5",{"name":"google-site-verification","content":"lCkv5T7d4arQ-RPy5tUh6QyB5b3g6dlYtGxotDj1anQ"}],["$","meta","6",{"property":"og:title","content":"HTCONDOR-2014-0001 — HTCondor Software Suite"}],["$","meta","7",{"property":"og:description","content":"An attacker can potentially gain unauthorized access to jobs."}],["$","meta","8",{"property":"og:url","content":"https://htcondor.org/security/vulnerabilities/HTCONDOR-2014-0001/"}],["$","meta","9",{"property":"og:site_name","content":"HTCondor Software Suite"}],["$","meta","10",{"property":"og:locale","content":"en_US"}],["$","meta","11",{"property":"og:image","content":"https://htcondor.org/opengraph-image.jpg"}],["$","meta","12",{"property":"og:image:width","content":"601"}],["$","meta","13",{"property":"og:image:height","content":"300"}],["$","meta","14",{"property":"og:image:alt","content":"HTCondor Software Suite"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"HTCONDOR-2014-0001 — HTCondor Software Suite"}],["$","meta","18",{"name":"twitter:description","content":"An attacker can potentially gain unauthorized access to jobs."}],["$","meta","19",{"name":"twitter:image","content":"https://htcondor.org/opengraph-image.jpg"}],["$","meta","20",{"name":"twitter:image:alt","content":"HTCondor Software Suite"}],["$","meta","21",{"name":"twitter:image:width","content":"601"}],["$","meta","22",{"name":"twitter:image:height","content":"300"}],["$","link","23",{"rel":"icon","href":"/htcondor/favicon.ico?favicon.1d8-boh_ar0t-.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1f","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@20","v":null,"s":"$8"}},"u":"$@21","b":"jyd2Fie0a3OUA2qV9HK_o"}
+22:I[36193,["$3"],"OutletBoundary"]
+17:["$","script","script-0",{"src":"/htcondor/_next/static/chunks/2n19ne837l543.js","async":true}]
+18:["$","$L22",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+21:true
+8:300
+23:null
+8:C
+c:"$undefined"
+a:"$undefined"
+6:"$undefined"
+20:"$undefined"
+19:"$undefined"

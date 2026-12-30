@@ -1,1 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /manual/
+
+Host: https://research.cs.wisc.edu/htcondor
 Sitemap: https://research.cs.wisc.edu/htcondor/sitemap.xml
